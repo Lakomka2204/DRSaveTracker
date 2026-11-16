@@ -43,18 +43,17 @@ namespace DRSTCore
         }
         private readonly Dictionary<int, string> roomDict;
         private readonly Dictionary<int, int> localRoomRefs;
-
-        public string? this[int id]
+        public string? GetRoomName(int chapter, int id)
         {
-            get
-            {
-                if (localRoomRefs.TryGetValue(id, out var globalId))
-                    id = globalId;
-                if (roomDict.TryGetValue(id, out var room))
-                    return room;
-                else
-                    return null;
-            }
+            if (id == 0)
+                return roomDict.GetValueOrDefault(id);
+            var globalId = id < 10000 
+                ? id + 1 + (chapter * 10000)
+                : id;
+            if (!roomDict.ContainsKey(globalId) &&
+                localRoomRefs.TryGetValue(id, out var localRefId))
+                globalId = localRefId;
+            return roomDict.GetValueOrDefault(globalId);
         }
     }
 }

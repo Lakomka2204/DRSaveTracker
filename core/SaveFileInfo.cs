@@ -96,8 +96,8 @@ namespace DRSTCore
 
             if (roomMapper is null)
                 return;
-            var rName = roomMapper[Room];
-            if (rName is null)
+            var rName = roomMapper.GetRoomName(Chapter,Room);
+            if (rName is null && Room != 20085)
                 Console.WriteLine("Unknown room id or ch2 Dark World? (20085): {0}, caller: {1}",Room,FileName);
             RoomName = rName ?? "Dark World?";
         }

@@ -1,44 +1,79 @@
 id,localid,gmsname,name
 10283,2,room_krisroom,Kris's Room
+10315,35,room_dark1,??????
 10316,35,room_dark1a,??????
+10320,40,room_dark_wobbles,Eye Puzzle
 10321,40,room_dark_eyepuzzle,Eye Puzzle
+10325,45,room_castle_outskirts,Castle Town
 10326,45,room_castle_town,Castle Town
+10329,49,room_castle_darkdoor,Field - Great Door
 10330,49,room_field_start,Field - Great Door
+10336,56,room_field_puzzle1,Field - Maze of Death
 10337,56,room_field_maze,Field - Maze of Death
+10339,59,room_field_getsusie,Field - Seam's Shop
 10340,59,room_field_shop1,Field - Seam's Shop
+10348,68,room_field_checkers6,Field - Great Board
 10349,68,room_field_checkers3,Field - Great Board
+10351,71,room_field_checkers5,Field - Great Board 2
 10352,71,room_field_checkers7,Field - Great Board 2
+10353,73,room_field_checkersboss,Forest - Entrance
 10354,73,room_forest_savepoint1,Forest - Entrance
+10362,82,room_forest_area3,Forest - Bake Sale
 10363,82,room_forest_savepoint2,Forest - Bake Sale
+10370,90,room_forest_area5,Forest - Before Maze
 10371,90,room_forest_savepoint_relax,Forest - Before Maze
+10376,96,room_forest_maze_deadend2,Forest - After Maze
 10377,96,room_forest_savepoint3,Forest - After Maze
 10378,97,room_forest_fightsusie,Forest - Thrashing Room
+10387,107,room_cc_prisonlancer,Card Castle - Prison
 10388,107,room_cc_prison_to_elevator,Card Castle - Prison
+10391,111,room_cc_elevator,Card Castle - ???
 10392,111,room_cc_prison_prejoker,Card Castle - ???
+10394,114,room_cc_entrance,Card Castle - 1F
 10395,114,room_cc_1f,Card Castle - 1F
+10403,123,room_cc_clover,Card Castle - 5F
 10404,123,room_cc_5f,Card Castle - 5F
+10406,126,room_cc_6f,Card Castle - Throne
 10407,126,room_cc_throneroom,Card Castle - Throne
 20004,199,room_dw_mansion_prefountain,Queen's Mansion - Rooftop
 20010,0,room_gms_debug_failsafe,---
+20027,18,PLACE_CONTACT,Kris's Room
 20028,18,room_krisroom,Kris's Room
 20065,55,room_castle_town,Castle Town
+20070,61,room_dw_castle_area_1,Castle Town
 20071,61,room_dw_castle_area_2,Castle Town
 20072,62,room_dw_castle_area_2_transformed,My Castle Town
+20087,78,room_dw_cyber_rhythm_slide,Cyber Field - Entrance
 20088,78,room_dw_cyber_savepoint,Cyber Field - Entrance
+20092,83,room_dw_cyber_keyboard_puzzle_1,Cyber Field - Arcade Machine
 20093,83,room_dw_cyber_queen_boxing,Cyber Field - Arcade Machine
+20098,89,room_dw_cyber_music_final,Cyber Field - Music Shop
 20099,89,room_dw_cyber_musical_shop,Cyber Field - Music Shop
+20121,112,room_dw_city_split,Cyber City - Entrance
 20122,112,room_dw_city_entrance,Cyber City - Entrance
+20124,115,room_dw_city_roadblock,Cyber City - First Alleyway
 20125,115,room_dw_city_hacker,Cyber City - First Alleyway
+20130,121,room_dw_city_queen_drunk,Cyber City - Music Shop
 20131,121,room_dw_city_savepoint,Cyber City - Music Shop
+20135,126,room_dw_city_cheesemaze,Cyber City - Mouse Alley
 20136,126,room_dw_city_mice3,Cyber City - Mouse Alley
+20137,128,room_dw_city_poppup,Cyber City - Second Alleyway
 20138,128,room_dw_city_berdly,Cyber City - Second Alleyway
+20142,133,room_dw_city_baseball,Cyber City - Heights
 20143,133,room_dw_city_postbaseball_1,Cyber City - Heights
+20161,152,room_dw_mansion_susieroom,Queen's Mansion - Guest Hall
 20162,152,room_dw_mansion_lightner_hallway,Queen's Mansion - Guest Hall
+20166,157,room_dw_mansion_dining_a,Queen's Mansion - Entrance
 20167,157,room_dw_mansion_entrance,Queen's Mansion - Entrance
+20180,171,room_dw_mansion_b_stairs,Queen's Mansion - Basement
 20181,171,room_dw_mansion_b_central,Queen's Mansion - Basement
+20196,187,room_dw_mansion_east_2f_d,Queen's Mansion - 3F
 20197,187,room_dw_mansion_east_3f,Queen's Mansion - 3F
+20202,193,room_dw_mansion_acid_tunnel_loop_rouxls,Queen's Mansion - Acid Tunnel
 20203,193,room_dw_mansion_acid_tunnel_exit,Queen's Mansion - Acid Tunnel
+20205,196,room_dw_mansion_east_4f_c,Queen's Mansion - 4F
 20206,196,room_dw_mansion_east_4f_d,Queen's Mansion - 4F
+20208,199,room_dw_mansion_top_post,Queen's Mansion - Rooftop
 30097,98,room_dw_couch_overworld_intro,Dark World
 30108,109,room_dw_snow_zone,Cold Place
 30134,135,room_dw_green_room,Green Room
