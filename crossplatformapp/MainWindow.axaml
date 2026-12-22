@@ -90,14 +90,6 @@
       BorderThickness="0,1,0,0"
       BorderBrush="{DynamicResource SystemControlBackgroundBaseLowBrush}">
       <StackPanel Orientation="Horizontal">
-        <TextBlock
-          Text="{Binding
-          Path=Sfw.IsEnabled,
-          StringFormat='Watcher Enabled: {0}',
-          Converter={StaticResource BoolToYesNoConverter}
-          }"
-          Margin="4"
-          />
           <TextBlock
           Text="{Binding
           Path=Sfw.BackupSizes,

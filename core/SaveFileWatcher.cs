@@ -97,7 +97,8 @@ public partial class SaveFileWatcher : ObservableObject
             .GroupBy(s => s.OriginalFileName)
             .Select(sg => sg.First())
             .OrderBy(s => s.Chapter)
-            .ThenBy(s => s.Slot);
+            .ThenBy(s => s.Slot)
+            .Where(s => s.Slot != -1);
         BackupSizes = allSaves.Sum(s => s.BackupSize);
         Saves = new ObservableCollection<SaveFileInfo>(allSaves);
     }

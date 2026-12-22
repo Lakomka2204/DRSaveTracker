@@ -48,11 +48,21 @@
                 </ToggleSwitch>
             </StackPanel>
         </StackPanel>
-        <TextBlock
+        <StackPanel 
+        Orientation="Vertical"
+        HorizontalAlignment="Right"
+        VerticalAlignment="Bottom"
+        Margin="10"
+            >
+
+            <TextBlock
             Text="{Binding AppVersion, StringFormat='Version: {0}'}"
             HorizontalAlignment="Right"
-            VerticalAlignment="Bottom"
-            Margin="10"
             />
+            <TextBlock
+            Text="Author: Lakomka"
+            HorizontalAlignment="Right"
+            />
+        </StackPanel>
     </Grid>
 </Window>

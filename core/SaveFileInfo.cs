@@ -31,7 +31,7 @@ namespace DRSTCore
         [ObservableProperty]
         private string originalFileName = string.Empty;
         [ObservableProperty]
-        private DateTime lastWrite = DateTime.UnixEpoch;
+        private DateTime lastWrite = DateTime.MinValue;
         [ObservableProperty]
         private bool fileExists = false;
         [ObservableProperty]
