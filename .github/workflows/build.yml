@@ -17,10 +17,12 @@ jobs:
         include:
           - os: windows-latest
             rid: win-x64
+            arch: x64
             ext: .exe
           - os: windows-latest
             rid: win-x86
             ext: .exe
+            arch: x86
             # I don't have a mac to test this so yeah....
           # - os: macos-latest
           #   rid: osx-x64
@@ -43,7 +45,7 @@ jobs:
         shell: bash
         run: echo "VERSION=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
 
-      - name: Build
+      - name: Build app
         shell: bash
         run: >
           dotnet publish crossplatformapp/crossplatformapp.csproj \
@@ -51,25 +53,24 @@ jobs:
             -r ${{ matrix.rid }} \
             -o publish \
             --self-contained true \
-            -p:PublishSingleFile=true \
             -p:DebugType=None \
             -p:DebugSymbols=false \
             -p:PublishTrimmed=false \
-            -p:IncludeNativeLibrariesForSelfExtract=true \
-            -p:AllowedReferenceRelatedFileExtensions= \
             -p:Version=$VERSION
+      - name: Install Inno Setup 7
+        uses: DuckDuckStudio/setup-innosetup7@1.0.0
 
-      - name: Rename artifact per platform
-        shell: bash
-        run: |
-          mv "publish/DRSaveTracker${{ matrix.ext }}" \
-            "publish/DRSaveTracker-${{ env.VERSION }}-${{ matrix.rid }}${{ matrix.ext }}"
+      - name: Build installer
+        env:
+          VERSION: ${{ env.VERSION }}
+          ARCH: ${{ matrix.arch }}
+        run: iscc setup.iss
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7.0.1
         with:
           name: DRSaveTracker-${{ env.VERSION }}-${{ matrix.rid }}
-          path: publish/DRSaveTracker-${{ env.VERSION }}-${{ matrix.rid }}${{ matrix.ext }}
+          path: install/DRSaveTracker-${{ env.VERSION }}-${{ matrix.arch }}-setup${{ matrix.ext }}
 
   release:
     needs: build
